@@ -35,7 +35,7 @@ export default function PageHeader({
           </div>
           <div className={`hidden h-8 w-1 sm:block ${dark ? 'bg-slate-700' : 'bg-slate-200'}`} />
           <span
-            className={`text-[10px] font-black uppercase tracking-[0.2em] sm:text-xs ${dark ? 'text-slate-400' : 'text-slate-400'}`}
+            className={`text-xs font-black uppercase tracking-[0.2em] ${dark ? 'text-slate-400' : 'text-slate-400'}`}
           >
             {subtitle}
           </span>
@@ -48,7 +48,7 @@ export default function PageHeader({
           {title}
         </h1>
         <p
-          className={`max-w-xl text-base font-medium leading-relaxed sm:text-lg ${
+          className={`max-w-xl text-base font-medium leading-7 sm:text-lg ${
             dark ? 'text-slate-400' : 'text-slate-500'
           }`}
         >
